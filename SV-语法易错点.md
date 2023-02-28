@@ -8,9 +8,9 @@
    new[] 动态数组申请空间
    new()，类的方法
 
-### 3.数组和队列初始化的区别     
-    ![image](https://user-images.githubusercontent.com/55919713/221833073-39052082-2b1d-4643-8873-ae0a8fb64306.png)
-
+### 3.数组和队列初始化的区别       
+   ![image](https://user-images.githubusercontent.com/55919713/221833270-2fa12212-0cd5-4ed8-b45b-8c811dd5556e.png)
+  
 ### 4.越界读取    
    ![image](https://user-images.githubusercontent.com/55919713/221831378-09b248b5-fb68-41ce-b248-75f94e61b5b6.png)
 
