@@ -1,0 +1,6 @@
+    a. SystemVerilog和Verilog中的表达式位宽
+        https://blog.csdn.net/m0_46345246/article/details/121758747
+    b. dist 权重
+    https://www.cnblogs.com/yanli0302/p/12691967.html
+    c. 常用约束
+    d. 简单的sv编程实例
