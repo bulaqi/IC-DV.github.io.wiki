@@ -6,6 +6,12 @@
 
 2. # UVM  
 3. # VCS  
-4. # Verdi  
+   3.1. [vcs常用仿真选项](https://blog.csdn.net/bcs_01/article/details/79803304)  
+   3.2. [VCS基本选项命令介绍](https://blog.csdn.net/bulaqi/article/details/129260375)  
+   3.3. [VCS & Verdi 联合仿真总结](https://mp.csdn.net/mp_blog/creation/editor/new/128918834)  
+4. # Verdi   
+    4.1  [verdi常用操作](https://www.cnblogs.com/wt-seu/p/16010306.html)  
+
 5. # Vim  
+    5.1 [Vim 使用系统粘贴板复制粘贴](https://blog.csdn.net/blue_bm/article/details/17619797)
 6. # Linux  
