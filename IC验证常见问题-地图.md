@@ -14,6 +14,6 @@
 
 5. # Vim  
     5.1 [Vim 使用系统粘贴板复制粘贴](https://blog.csdn.net/blue_bm/article/details/17619797)  
-    5.2 [Nerdtree 导航按照内容跳转]( https://blog.csdn.net/u014789533/article/details/115371770)
+    5.2 [Nerdtree 导航按照内容跳转](https://blog.csdn.net/u014789533/article/details/115371770)
 
 6. # Linux  
