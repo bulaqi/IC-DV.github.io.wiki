@@ -16,5 +16,6 @@
 5. # Vim  
     5.1 [Vim 使用系统粘贴板复制粘贴](https://blog.csdn.net/blue_bm/article/details/17619797)  
     5.2 [Nerdtree 导航按照内容跳转](https://blog.csdn.net/u014789533/article/details/115371770)
+    5.3 [VIM学习笔记 键盘映射 (Map)](https://zhuanlan.zhihu.com/p/24713018#:~:text=%E4%BD%BF%E7%94%A8%3Amap%E5%91%BD%E4%BB%A4%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%B0%86%E9%94%AE%E7%9B%98%E4%B8%8A%E7%9A%84%E6%9F%90%E4%B8%AA%E6%8C%89%E9%94%AE%E4%B8%8EVim%E7%9A%84%E5%91%BD%E4%BB%A4%E7%BB%91%E5%AE%9A%E8%B5%B7%E6%9D%A5%E3%80%82%20%E4%BE%8B%E5%A6%82%E4%BD%BF%E7%94%A8%E4%BB%A5%E4%B8%8B%E5%91%BD%E4%BB%A4%EF%BC%8C%E5%8F%AF%E4%BB%A5%E9%80%9A%E8%BF%87F5%E9%94%AE%E5%B0%86%E5%8D%95%E8%AF%8D%E7%94%A8%E8%8A%B1%E6%8B%AC%E5%8F%B7%E6%8B%AC%E8%B5%B7%E6%9D%A5%EF%BC%9A%20%3Amap,%3CF5%3E%20i%20%7Bea%7D%3CEsc%3E)
 
 6. # Linux  
