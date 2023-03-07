@@ -1,4 +1,4 @@
-1. # 常用简单的
+# 1. 常用简单的
 ~~~
 `define uvm_field_int(ARG,FLAG) //整数
 `define uvm_field_real(ARG,FLAG)  //实数
@@ -16,7 +16,7 @@ typedef enum {TB_TRUE, TB_FALSE} tb_bool_e;
 ~~~
 
 
-2. # 与动态数组有关的uvm_field系列宏有：
+# 2.与动态数组有关的uvm_field系列宏有：
 ~~~
 `define uvm_field_array_enum(ARG,FLAG)
 `define uvm_field_array_int(ARG,FLAG)
@@ -25,7 +25,7 @@ typedef enum {TB_TRUE, TB_FALSE} tb_bool_e;
 ~~~
 这里只有4种， 相比于前面的uvm_field系列宏少了event类型和real类型。 另外一个重要的变化是enum类型的数组里也只有两个参数。
 
-3. # 静态数组相关的uvm_field系列宏有
+# 3. 静态数组相关的uvm_field系列宏有
 ~~~
 `define uvm_field_sarray_int(ARG,FLAG)
 `define uvm_field_sarray_enum(ARG,FLAG)
@@ -33,7 +33,7 @@ typedef enum {TB_TRUE, TB_FALSE} tb_bool_e;
 `define uvm_field_sarray_string(ARG,FLAG）
 ~~~
 
-4. # 与队列相关的uvm_field系列宏有
+# 4. 与队列相关的uvm_field系列宏有
 ~~~
 `define uvm_field_queue_enum(ARG,FLAG)
 `define uvm_field_queue_int(ARG,FLAG)
@@ -42,7 +42,7 @@ typedef enum {TB_TRUE, TB_FALSE} tb_bool_e;
 ~~~
 这里也是4种， 且对于enum类型来说， 也只需要两个参数。
 
-5. # 联合数组
+# 5. 联合数组
 ~~~
 `define uvm_field_aa_int_string(ARG, FLAG)
 `define uvm_field_aa_string_string(ARG, FLAG)
