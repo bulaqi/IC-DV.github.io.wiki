@@ -17,7 +17,7 @@ typedef enum {TB_TRUE, TB_FALSE} tb_bool_e;
 ~~~
 
 
-# 2.与动态数组有关的uvm_field系列宏有：
+# 2. 与动态数组有关的uvm_field系列宏有：
 ~~~
 `define uvm_field_array_enum(ARG,FLAG)
 `define uvm_field_array_int(ARG,FLAG)
