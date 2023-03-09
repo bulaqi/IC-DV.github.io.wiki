@@ -18,7 +18,7 @@
 
 ## 分析
 端口对应关系：\
-![image](https://user-images.githubusercontent.com/55919713/224035913-641657d7-bbe2-49bd-a22a-4a64d0362ff9.png align ="center")  
+![image](https://user-images.githubusercontent.com/55919713/224035913-641657d7-bbe2-49bd-a22a-4a64d0362ff9.png)  
 
 # 总结:
 
