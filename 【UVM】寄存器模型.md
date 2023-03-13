@@ -1,13 +1,13 @@
 # 组成
    寄存器模型主要功能分为4部分，分别是
    寄存器模型ral文件
-   env中寄存器模式的例化已经工作模式设置
+   env中寄存器模式的例化,以及工作模式设置
    寄存器模型的时序的组件，eg，AHB_seq 或者Cbus等时序总线
    寄存器模型的调用
    
 ## 1.    寄存器模型ral文件
 该文件一般是由脚本生成
-## 2.    env中寄存器模式的例化已经工作模式设置
+## 2.   base_tc中寄存器模式的例化,以及工作模式设置
    声明:
 ~~~
 reg_model  rm;
@@ -21,7 +21,7 @@ build_phase中设置
    rm.lock_model();
    rm.reset();
    reg_sqr_adapter = new("reg_sqr_adapter");
-   env.p_rm = this.rm;
+   env.p_rm = this.rm; //rm其实中在base_tc中，env中的p_rm指向了该对象
 ~~~
 
 connecet_phase中设置
@@ -36,6 +36,40 @@ function void base_test::connect_phase(uvm_phase phase);
 endfunction
 ~~~
 
-## 3.    寄存器模型的时序的组件
-## 4.    寄存器模型的调用
-## 5.    常用的方法
+## 3.    env中，组件的连接
+声明
+~~~
+   reg_model  p_rm;
+~~~
+
+conect_phase内组件的连接
+~~~
+function void my_env::connect_phase(uvm_phase phase);
+   super.connect_phase(phase);
+   i_agt.ap.connect(agt_mdl_fifo.analysis_export);
+   mdl.port.connect(agt_mdl_fifo.blocking_get_export);
+   mdl.ap.connect(mdl_scb_fifo.analysis_export);
+   scb.exp_port.connect(mdl_scb_fifo.blocking_get_export);
+   o_agt.ap.connect(agt_scb_fifo.analysis_export);
+   scb.act_port.connect(agt_scb_fifo.blocking_get_export); 
+   mdl.p_rm = this.p_rm;  // md1组件内的地址，实际指向了env中的寄存器模型（其实是basic_tc中的）
+endfunction
+~~~
+## 4.    寄存器模型的时序的组件
+eg,AHB的对DUT端口的时序代码，此次不赘述
+
+## 5.    寄存器模型的调用
+eg,rm中声明寄存器模型的，让实际指向basic_tc中的寄存器模型句柄
+~~~
+   reg_model p_rm;
+~~~
+
+main_phase中使用
+~~~
+   uvm_status_e status;
+   uvm_reg_data_t value;  
+   ...
+    p_rm.invert.read(status, value, UVM_FRONTDOOR);
+~~~
+## 6.    常用的方法
+
