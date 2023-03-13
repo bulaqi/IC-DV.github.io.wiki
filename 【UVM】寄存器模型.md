@@ -58,7 +58,7 @@ endfunction
 ## 4.    寄存器模型的时序的组件
 eg,AHB的对DUT端口的时序代码，此次不赘述
 
-## 5.    寄存器模型的调用
+## 5.    寄存器模型的调用，调用read/write 函数
 eg,rm中声明寄存器模型的，让实际指向basic_tc中的寄存器模型句柄
 ~~~
    reg_model p_rm;
@@ -72,4 +72,18 @@ main_phase中使用
     p_rm.invert.read(status, value, UVM_FRONTDOOR);
 ~~~
 ## 6.    常用的方法
+###根据寄存器名称读写寄存器
+关键词：get_reg_by_name
+~~~
+task xxx::read_reg_f(string reg_name, string field_name, output uvm_reg_data); //读reg_name内field_name域段的值
+    uvm_status_e status;
+    uvm_reg reg_name_h;
+    uvm_reg_field filed_name_h;
 
+    reg_name_h = xxx_regmodel.xx_block.get_reg_by_name(reg_name);
+    reg_name_h.read(status,rdata);
+    filed_name_h = reg_name_h.get_field_by_name(filed_name);
+    rdata = filed_name_h .get();
+
+endtask
+~~~
