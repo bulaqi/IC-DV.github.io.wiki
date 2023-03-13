@@ -88,3 +88,6 @@ task xxx::read_reg_f(string reg_name, string field_name, output uvm_reg_data); /
 
 endtask
 ~~~
+
+## 7.    引用
+https://blog.csdn.net/gsjthxy/article/details/105518782
