@@ -74,7 +74,7 @@ main_phase中使用
 ~~~
 ## 6.    常用的方法
 ###根据寄存器名称读写寄存器
-关键词：get_reg_by_name
+关键词：get_reg_by_name/ get_field_by_name
 ~~~
 task xxx::read_reg_f(string reg_name, string field_name, output uvm_reg_data); //读reg_name内field_name域段的值
     uvm_status_e status;
