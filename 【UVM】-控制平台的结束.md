@@ -19,8 +19,14 @@ always@(posedge  sys_clk) begin
 end
 ~~~
 
-- 2. out_monitor( 置位计数信号信号)
+- 2. out_monitor( 收到axi总线数据后，置位计数信号)
 ~~~
+fork
+    xx_rev_pkt();
+    rcv_wait_done(tr);
+join
+
+
 ...
 task xx::rcv_wait_done(axi_transcaion tr)
     if(tr.addr) 
@@ -29,22 +35,26 @@ endtask
 ...
 ~~~
 
-- 3. basic_tc(信号的逻辑处理)
+- 3. basic_tc( 等待收到1次axi的接收完成信号)
 ~~~
-task xx_basic_tc::wait_done
+task xx_basic_tc::one_axi_trans_done
 	@(posedge top_vif.axi_clk iff(top_vif.nxt_xx_done ==1'b1));
 endtask
 ~~~
 
-- 4. 用例中xx_test.sv
+- 4. 用例中xx_test.sv（run_phase中等待，发的数目和接收的数目一致）
 ~~~
-fork
-	repeat(N) begin
-		`uvm_do_with(my_transacion)
-	end
-	
-	repeat(N) begin
-		wait_mo_rcv_done();
-	end	
-join
+run_phase();
+...
+	fork
+		repeat(N) begin
+			`uvm_do_with(my_transacion)
+		end
+		
+		repeat(N) begin
+			one_axi_trans_done();
+		end	
+	join
+....
+end_phase
 ~~~
