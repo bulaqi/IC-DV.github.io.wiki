@@ -6,29 +6,43 @@
 
 # 3. 实例
 
-#interface
+- 1. interface(声明信号，信号复位逻辑，只维持1拍)
 ~~~
-
 logic nxt_xx_done;
+...
 always@(posedge  sys_clk) begin
-	if(nxt_xx_dones == 1'b1) begin
+	if(nxt_xx_done == 1'b1) begin
 		nxt_xx_dones <=1'b1
 	end else begin
-		nxt_xx_dones <=1'b0
+		nxt_xx_done <=1'b0
 	end
 end
 ~~~
 
-#out_monitor
+- 2. out_monitor( 置位计数信号信号)
+~~~
+...
+task xx::rcv_wait_done(axi_transcaion tr)
+    if(tr.addr) 
+	xx_vif.nxt_xx_done << 1;
+endtask
+...
 ~~~
 
-req
-task
+- 3. basic_tc(信号的逻辑处理)
+task xx_basic_tc::wait_done
+	@(posedge top_vif.axi_clk iff(top_vif.nxt_xx_done ==1'b1));
+endtask
 
+- 4. 用例中xx_test.sv
 ~~~
-
-
-用例中xx_test.sv
-~~~
-
+fork
+	repeat(N) begin
+		`uvm_do_with(my_transacion)
+	end
+	
+	repeat(N) begin
+		wait_mo_rcv_done();
+	end	
+join
 ~~~
