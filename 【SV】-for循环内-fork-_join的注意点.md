@@ -1,4 +1,5 @@
 知识点：SV 默认是静态变量，在for 循环内fork 需要特别注意
+解决方案：利用 **动态变量传参**
 
 ~~~~
 task cq_rm_proc::cq_proc(int ch_id);
