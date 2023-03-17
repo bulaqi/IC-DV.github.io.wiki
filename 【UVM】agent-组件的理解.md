@@ -12,5 +12,5 @@
 - 用于 checker 和 coverage
 
 # 3.特殊说明
-【TIPS】AXI作为输出口时，AXI_VIP组件应该设置的active模式接收数据 \
+【TIPS】DUT AXI作为输出口时，测试平台AXI_VIP 组件 slave方式，应该设置为**active模式** \接收数据
 原因：axi写数据后有response,需要drive发送，如果设置为passive模式，则无法发送response信号，出现错误
