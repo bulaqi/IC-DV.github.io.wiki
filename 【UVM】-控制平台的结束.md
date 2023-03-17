@@ -7,8 +7,26 @@
 # 3. 实例
 
 #interface
-logic nxt_cb_done
-always@(posedge  xx_clk) begin
-if(nxt_cb_done == 1'b1) begin
+~~~
 
-end 
+logic nxt_xx_done;
+always@(posedge  sys_clk) begin
+	if(nxt_xx_dones == 1'b1) begin
+		nxt_xx_dones <=1'b1
+	end else begin
+		nxt_xx_dones <=1'b0
+	end
+end
+~~~
+
+#out_monitor
+~~~
+
+
+~~~
+
+
+用例中xx_test.sv
+~~~
+
+~~~
