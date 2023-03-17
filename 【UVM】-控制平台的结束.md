@@ -30,9 +30,11 @@ endtask
 ~~~
 
 - 3. basic_tc(信号的逻辑处理)
+~~~
 task xx_basic_tc::wait_done
 	@(posedge top_vif.axi_clk iff(top_vif.nxt_xx_done ==1'b1));
 endtask
+~~~
 
 - 4. 用例中xx_test.sv
 ~~~
