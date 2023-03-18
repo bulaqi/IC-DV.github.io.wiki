@@ -12,7 +12,7 @@ typedef struct {
 
 class pf_cfg_pkt extends uvm_sequnence_item
 	rand queue_reg_cfg_s iocq_ring[32]; //此处也需要rand
-	
+	// 此处正确
 	constraint iocq_rang_cons{
 		iocq_ring[0].base_addr inside {[63'h10_0000:63'h30_0000]};
 		iocq_ring[0].depth inside {[100:300]};
