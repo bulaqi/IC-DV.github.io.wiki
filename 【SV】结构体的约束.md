@@ -18,7 +18,7 @@ class pf_cfg_pkt extends uvm_sequnence_item
 		iocq_ring[0].depth inside {[100:300]};
 		foreach(iocq_ring[i]){		
 			if(i==32) {
-				iocq_ring[32].base_addr == iocq_ring[31].base_addr + 4*4*iocq_ring[31].depth; 
+				iocq_ring[32].base_addr == iocq_ring[31].base_addr + 4*4*iocq_ring[31].depth;   //在transaction内不能之间约束数组之间的依赖，因为此时没有randomize,前一个元素还未随机出内容
 				iocq_ring[32].depth inside {[100:300]};
 			} else{
 				iocq_ring[i+1].base_addr == iocq_ring[i].base_addr+4*4*iocq_ring[i].depth;
