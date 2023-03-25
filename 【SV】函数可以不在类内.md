@@ -14,3 +14,6 @@ env 下的多个组件需要一套公用的方法，如果分别写在类内，�
 task atuomatic  get_sq_head();
 endtask
 ~~~
+
+### 参考
+[SV中的automatic与static](https://blog.csdn.net/better_xiaoxuan/article/details/79015165)
