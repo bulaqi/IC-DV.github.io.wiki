@@ -1,0 +1,1 @@
+factory 机制
