@@ -5,8 +5,8 @@
 for(int i=0;i<inputs.burst_length;i++)
 	axi_rcv_data_arrary.push_back(inputs.data[i]);
 	while(axi_rcv_data_arrary.size > 0) begin
-		//nvme_cqe_trans= new ("nvme_cqe_trans")// 如果没有，端口数据只会是最后一个数据，
-												//因为句柄会被覆盖
+		//nvme_cqe_trans= new ("nvme_cqe_trans")// 易错点，如果没有，端口数据只会是最后一个数据，
+							//因为句柄会被覆盖
 		axi_rcv_data_arrary = axi_rcv_data_arrary.pop_front;
 		for(int i=0; i<4;i ++) begin
 			cqe_data_array[i]= axi_rcv_data_arrary[i*32+32];
