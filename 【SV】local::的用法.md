@@ -33,5 +33,14 @@ endclass
 
 ~~~
 
+分析：
+data表示变量：
+- 当task没有传递参数时，local::data表示chnl_generator::data
+- 当task有传递参数时，local::data表示任务传递进来的参数
+- local:: 表示“域”，而不是句柄，可以用local::this表示调用randmize() 函数的对象句柄。
+约束体with{约束}中的变量名查找顺序默认是从被随机化对象开始查找。如果调用randomize()函数局部域中也有同名变量，那就需要使用 local:: 来显式声明该变量来源于外部函数，而非被随机化的对象。
+
+
+
 ### 参考
  [sv 约束中的local用法](https://blog.csdn.net/sinat_41774721/article/details/122328741)
