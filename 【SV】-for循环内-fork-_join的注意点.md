@@ -13,7 +13,7 @@ task cq_rm_proc::run_phase(uvm_phase pahse);
         fork
             automatic int k =i；
             cq_proc(k);
-            //cq_proc(i);  // **直接传递i ,发生错误，cq_proc传递的i值等于5**
+            //cq_proc(i);  // 直接传递i ,发生错误，cq_proc传递的i值等于5
         join_none
     end
 endtask
