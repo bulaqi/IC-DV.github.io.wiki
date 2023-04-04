@@ -112,9 +112,9 @@ append_front_2a and 2b-空格字符（' '）和句点字符（'.'）是自然标
 
 #### 5.宏在程序块中的用法  
 用于覆盖多个地方相同的程序块代码的宏。  
-程序块的宏  
+程序块的宏：  
 ![image](https://user-images.githubusercontent.com/55919713/229836862-4e8ce5fb-252a-4d20-8833-2d5c9d36534c.png)   
-宏用法： 
+宏用法：   
 ![image](https://user-images.githubusercontent.com/55919713/229836929-16e981f7-8325-4321-ac44-bc9ab2ff39bf.png)
 
 
