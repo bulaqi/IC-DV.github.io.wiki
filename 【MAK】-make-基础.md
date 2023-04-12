@@ -27,5 +27,23 @@ $ make --file=rules.txt
 总之，make只是一个根据指定的Shell命令进行构建的工具。它的规则很简单，你规定要构建哪个文件、它依赖哪些源文件，当那些文件有变动时，如何重新构建它。
 
 # 二、Makefile文件的格式
+构建规则都写在Makefile文件里面，要学会如何Make命令，就必须学会如何编写Makefile文件。
+## 2.1 概述
+### 2.2 目标（target）
+### 2.3 前置条件（prerequisites）
+### 2.4 命令（commands）
+
 # 三、Makefile文件的语法
+### 3.1 注释
+### 3.2 回声（echoing）
+### 3.3 通配符
+### 3.4 模式匹配
+### 3.6 内置变量（Implicit Variables）
+### 3.7 自动变量（Automatic Variables）
+### 3.8 判断和循环
+### 3.9 函数
+
+
 # 四、Makefile 的实例
+### （1）执行多个目标
+### （2）编译C语言项目
