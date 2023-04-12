@@ -12,6 +12,8 @@
  * [linux 常用操作](https://github.com/bulaqi/IC-DV.github.io/wiki/%E3%80%90linux%E3%80%91%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C)
  * [shell 常用操作](https://github.com/bulaqi/IC-DV.github.io/wiki/%E3%80%90shell%E3%80%91-%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C)
  * [gvim 常用操作](https://github.com/bulaqi/IC-DV.github.io/wiki/%E3%80%90VIM%E3%80%91%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C)
+ * [MiniBufExplorer 常用操作](https://github.com/bulaqi/IC-DV.github.io/wiki/MiniBufExplorer%E7%9A%84%E4%BD%BF%E7%94%A8)
  * [verdi 常用操作](https://github.com/bulaqi/IC-DV.github.io/wiki/%E3%80%90%E5%B7%A5%E5%85%B7%E3%80%91Verdi%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C)
+
 
  
