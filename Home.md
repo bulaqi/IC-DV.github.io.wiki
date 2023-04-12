@@ -1,1 +1,1 @@
-Welcome to the IC-DV.github.io wiki!
+奔跑吧，少年，沉淀自己，提升自己！
