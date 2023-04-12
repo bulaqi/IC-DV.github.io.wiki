@@ -1,0 +1,2 @@
+- 1. moudle的使用
+- 2. 查找某文件名后删除： find ../tc -name "icrun.cfg" -delete
