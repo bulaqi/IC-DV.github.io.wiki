@@ -249,7 +249,7 @@ output:
 #### （5）$*
 #### （6）$(@D) 和 $(@F)
 #### （7）$(<D) 和 $(<F)
-/$(<D) 和 /$(<F) 分别指向 $< 的目录名和文件名。
+`$(<D)` 和 `$(<F) `分别指向 $< 的目录名和文件名。
 
 所有的自动变量清单，请看[手册](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html)。下面是自动变量的一个例子。
 
