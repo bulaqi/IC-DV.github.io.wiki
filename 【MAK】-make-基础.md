@@ -137,10 +137,110 @@ var-kept:
 
 # 三、Makefile文件的语法
 ### 3.1 注释
+井号（#）在Makefile中表示注释。
+
+~~~
+# 这是注释
+result.txt: source.txt
+    # 这是注释
+    cp source.txt result.txt # 这也是注释
+~~~
 ### 3.2 回声（echoing）
+正常情况下，make会打印每条命令，然后再执行，这就叫做回声（echoing）。
+
+
+test:
+    # 这是测试
+执行上面的规则，会得到下面的结果。
+
+
+$ make test
+# 这是测试
+在命令的前面加上@，就可以关闭回声。
+
+~~~
+test:
+    @# 这是测试
+~~~
+现在再执行make test，就不会有任何输出。
+
+由于在构建过程中，需要了解当前在执行哪条命令，所以通常只在注释和纯显示的echo命令前面加上@。
+
+~~~
+test:
+    @# 这是测试
+    @echo TODO
+~~~
 ### 3.3 通配符
+通配符（wildcard）用来指定一组符合条件的文件名。Makefile 的通配符与 Bash 一致，主要有星号（*）、问号（？）和 [...] 。比如， *.o 表示所有后缀名为o的文件。
+
+~~~
+clean:
+        rm -f *.o
+~~~
 ### 3.4 模式匹配
+Make命令允许对文件名，进行类似正则运算的匹配，主要用到的匹配符是%。比如，假定当前目录下有 f1.c 和 f2.c 两个源码文件，需要将它们编译为对应的对象文件。
+
+~~~
+%.o: %.c
+~~~
+等同于下面的写法。
+
+~~~
+f1.o: f1.c
+f2.o: f2.c
+~~~
+使用匹配符%，可以将大量同类型的文件，只用一条规则就完成构建。
+
+
+### 3.5 变量和赋值符
+
+Makefile 允许使用等号自定义变量。
+
+~~~
+txt = Hello World
+test:
+    @echo $(txt)
+~~~
+上面代码中，变量 txt 等于 Hello World。调用时，变量需要放在 $( ) 之中。
+
+调用Shell变量，需要在美元符号前，再加一个美元符号，这是因为Make命令会对美元符号转义。
+
+~~~
+test:
+    @echo $$HOME
+~~~
+有时，变量的值可能指向另一个变量。
+
+~~~
+v1 = $(v2)
+~~~
+上面代码中，变量 v1 的值是另一个变量 v2。这时会产生一个问题，v1 的值到底在定义时扩展（静态扩展），还是在运行时扩展（动态扩展）？如果 v2 的值是动态的，这两种扩展方式的结果可能会差异很大。
+
+为了解决类似问题，Makefile一共提供了四个赋值运算符 （=、:=、？=、+=），它们的区别请看[StackOverflow](http://stackoverflow.com/questions/448910/makefile-variable-assignment)。
+
+~~~
+VARIABLE = value
+# 在执行时扩展，允许递归扩展。
+
+VARIABLE := value
+# 在定义时扩展。
+
+VARIABLE ?= value
+# 只有在该变量为空时才设置值。
+
+VARIABLE += value
+# 将值追加到变量的尾端。
+~~~
+
 ### 3.6 内置变量（Implicit Variables）
+Make命令提供一系列内置变量，比如，$(CC) 指向当前使用的编译器，$(MAKE) 指向当前使用的Make工具。这主要是为了跨平台的兼容性，详细的内置变量清单见[手册](https://www.gnu.org/software/make/manual/html_node/Implicit-Variables.html)。
+
+~~~
+output:
+    $(CC) -o output input.c
+~~~
+
 ### 3.7 自动变量（Automatic Variables）
 ### 3.8 判断和循环
 ### 3.9 函数
@@ -149,5 +249,7 @@ var-kept:
 # 四、Makefile 的实例
 ### （1）执行多个目标
 ### （2）编译C语言项目
+
+
 
 
