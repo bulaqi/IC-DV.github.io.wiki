@@ -1,4 +1,4 @@
-****代码变成可执行文件，叫做[编译](https://www.ruanyifeng.com/blog/2014/11/compiler.html)（compile）；先编译这个，还是先编译那个（即编译的安排），叫做[构建](https://en.wikipedia.org/wiki/Software_build)（build）
+代码变成可执行文件，叫做[编译](https://www.ruanyifeng.com/blog/2014/11/compiler.html)（compile）；先编译这个，还是先编译那个（即编译的安排），叫做[构建](https://en.wikipedia.org/wiki/Software_build)（build）
 # 一、Make的概念
 Make这个词，英语的意思是"制作"。Make命令直接用了这个意思，就是要做出某个文件。比如，要做出文件a.txt，就可以执行下面的命令。
 
@@ -148,14 +148,16 @@ result.txt: source.txt
 ### 3.2 回声（echoing）
 正常情况下，make会打印每条命令，然后再执行，这就叫做回声（echoing）。
 
-
+~~~
 test:
     # 这是测试
+~~~
 执行上面的规则，会得到下面的结果。
 
-
+~~~
 $ make test
 # 这是测试
+~~~
 在命令的前面加上@，就可以关闭回声。
 
 ~~~
@@ -234,7 +236,7 @@ VARIABLE += value
 ~~~
 
 ### 3.6 内置变量（Implicit Variables）
-Make命令提供一系列内置变量，比如，$(CC) 指向当前使用的编译器，$(MAKE) 指向当前使用的Make工具。这主要是为了跨平台的兼容性，详细的内置变量清单见[手册](https://www.gnu.org/software/make/manual/html_node/Implicit-Variables.html)。
+Make命令提供一系列内置变量，比如，**`$(CC)` 指向当前使用的编译器，`$(MAKE) `指向当前使用的Make工具**。这主要是为了跨平台的兼容性，详细的内置变量清单见[手册](https://www.gnu.org/software/make/manual/html_node/Implicit-Variables.html)。
 
 ~~~
 output:
@@ -311,7 +313,7 @@ all:
     done
 ~~~
 
-# 等同于
+等同于
 ~~~
 all:
     for i in one two three; do \
