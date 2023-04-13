@@ -242,6 +242,24 @@ output:
 ~~~
 
 ### 3.7 自动变量（Automatic Variables）
+#### （1）$@
+#### （2）$<
+#### （3）$?
+#### （4）$^
+#### （5）$*
+#### （6）$(@D) 和 $(@F)
+#### （7）$(<D) 和 $(<F)
+/$(<D) 和 /$(<F) 分别指向 $< 的目录名和文件名。
+
+所有的自动变量清单，请看[手册](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html)。下面是自动变量的一个例子。
+
+~~~
+dest/%.txt: src/%.txt
+    @[ -d dest ] || mkdir dest
+    cp $< $@
+~~~
+上面代码将 src 目录下的 txt 文件，拷贝到 dest 目录下。首先判断 dest 目录是否存在，如果不存在就新建，然后，$< 指代前置文件（src/%.txt）， $@ 指代目标文件（dest/%.txt）。
+
 ### 3.8 判断和循环
 ### 3.9 函数
 
