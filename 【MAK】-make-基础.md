@@ -1,4 +1,4 @@
-代码变成可执行文件，叫做[编译](https://www.ruanyifeng.com/blog/2014/11/compiler.html)（compile）；先编译这个，还是先编译那个（即编译的安排），叫做[构建](https://en.wikipedia.org/wiki/Software_build)（build）
+****代码变成可执行文件，叫做[编译](https://www.ruanyifeng.com/blog/2014/11/compiler.html)（compile）；先编译这个，还是先编译那个（即编译的安排），叫做[构建](https://en.wikipedia.org/wiki/Software_build)（build）
 # 一、Make的概念
 Make这个词，英语的意思是"制作"。Make命令直接用了这个意思，就是要做出某个文件。比如，要做出文件a.txt，就可以执行下面的命令。
 
@@ -107,7 +107,7 @@ all:
 ~~~
 上面代码用.RECIPEPREFIX指定，大于号（>）替代tab键。所以，每一行命令的起首变成了大于号，而不是tab键。
 
-需要注意的是，每行命令在一个单独的shell中执行。这些Shell之间没有继承关系。
+需要注意的是，****每行命令在一个单独的shell中执行。这些Shell之间没有继承关系。****
 ~~~
 var-lost:
     export foo=bar
@@ -164,7 +164,7 @@ test:
 ~~~
 现在再执行make test，就不会有任何输出。
 
-由于在构建过程中，需要了解当前在执行哪条命令，所以通常只在注释和纯显示的echo命令前面加上@。
+由于在构建过程中，需要了解当前在执行哪条命令，****所以通常只在注释和纯显示的echo命令前面加上@。****
 
 ~~~
 test:
@@ -204,7 +204,7 @@ test:
 ~~~
 上面代码中，变量 txt 等于 Hello World。调用时，变量需要放在 $( ) 之中。
 
-调用Shell变量，需要在美元符号前，再加一个美元符号，这是因为Make命令会对美元符号转义。
+**调用Shell变量，需要在美元符号前，再加一个美元符号，这是因为Make命令会对美元符号转义**。
 
 ~~~
 test:
