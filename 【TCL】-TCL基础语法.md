@@ -183,12 +183,11 @@ list与contact的区别：\
   ~~~
   lsort ?options?list
   ~~~
-
   ![image](https://user-images.githubusercontent.com/55919713/232242052-0ff8c75e-825b-41e5-9e3a-2271be581ba5.png)  
   1. 按照ASCII码的顺序排序，是默认状态
   2. 按照字典顺序排序。
   3. 按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。
-  4.按照整数排序，要求列表里面的元素都能够正确转化为整数
+  4.按照整数排序，要求列表里面的元素都能够正确转化为整数\
   ![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
   1. increasing 按照升序排列
   2. decreasing 按照降序排列
