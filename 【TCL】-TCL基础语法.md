@@ -137,65 +137,63 @@ set q [list]
 llength $q
 0
 ~~~
-创建列表的方法有很多种，但list是最常见的。
-另外上面介绍的列表除了创建一个新的列表，还有基于列表为元素的，这里我将其分开。
-基于单词元素和列表元素的有： { } 、list、lrepeat
-其余都是基于列表元素
-list与contact的区别：
-concat是去掉了一层列表结构后，再组合所有的元素 \
-
-![image](https://user-images.githubusercontent.com/55919713/232241918-c2a50ddc-79aa-4f97-bec8-1b9a73d97c92.png)
-
+创建列表的方法有很多种，但list是最常见的。\
+另外上面介绍的列表除了创建一个新的列表，还有基于列表为元素的，这里我将其分开。\
+基于单词元素和列表元素的有： { } 、list、lrepeat \
+其余都是基于列表元素\
+list与contact的区别：\
+      concat是去掉了一层列表结构后，再组合所有的元素 \
+      ![image](https://user-images.githubusercontent.com/55919713/232241918-c2a50ddc-79aa-4f97-bec8-1b9a73d97c92.png)
 
 - llength:返回一个列表的元素个数
-llength list
-![image](https://user-images.githubusercontent.com/55919713/232241944-9a49f956-2927-4374-992f-41252a0af1ea.png)
+  llength list \
+    ![image](https://user-images.githubusercontent.com/55919713/232241944-9a49f956-2927-4374-992f-41252a0af1ea.png)
 
 - lindex ：返回索引值对应的列表元素
-元素的下标从0开始算起。如果没有index参数就返回整个列表，如果index对应的元素还是一个列表就返回对应子列表中的元素。\
-![image](https://user-images.githubusercontent.com/55919713/232241961-9002f78e-0838-4f11-895c-ac3d606fee01.png)
+  元素的下标从0开始算起。如果没有index参数就返回整个列表，如果index对应的元素还是一个列表就返回对应子列表中的元素。\
+  ![image](https://user-images.githubusercontent.com/55919713/232241961-9002f78e-0838-4f11-895c-ac3d606fee01.png)
 
 - lrange：-返回指定区间的列表元素
-~~~
-lrange list first last
-~~~
-返回列表list一个区间的元素，区间由first和last指定\
-![image](https://user-images.githubusercontent.com/55919713/232241983-67b4c17a-7aec-4c7a-b47a-2185c5d45bf5.png)
+  ~~~
+  lrange list first last
+  ~~~
+  返回列表list一个区间的元素，区间由first和last指定\
+  ![image](https://user-images.githubusercontent.com/55919713/232241983-67b4c17a-7aec-4c7a-b47a-2185c5d45bf5.png)
 
 
-- lassign：将列表元素赋值给变量
-![image](https://user-images.githubusercontent.com/55919713/232241992-eb0c73bb-4341-416b-aa7d-ea601ace85b7.png)
+- lassign：将列表元素赋值给变量 \
+  ![image](https://user-images.githubusercontent.com/55919713/232241992-eb0c73bb-4341-416b-aa7d-ea601ace85b7.png)
 
 - lappend 在原列表后面添加元素
-lappend命令接收一个变量名（列表名），将元素添加到原列表后面\
-![image](https://user-images.githubusercontent.com/55919713/232242007-e4228e16-1bbf-4106-83ac-c066d8843f3c.png)
+  lappend命令接收一个变量名（列表名），将元素添加到原列表后面\
+  ![image](https://user-images.githubusercontent.com/55919713/232242007-e4228e16-1bbf-4106-83ac-c066d8843f3c.png)
 
-- lreplace列表元素替换
-![image](https://user-images.githubusercontent.com/55919713/232242019-8ff30c5e-95b3-47e8-89f0-48dcee9c8c17.png)
+- lreplace列表元素替换 \
+  ![image](https://user-images.githubusercontent.com/55919713/232242019-8ff30c5e-95b3-47e8-89f0-48dcee9c8c17.png)
 
 - lset 列表元素设置
-lset和lappend一样接收一个变量名作为参数，也会修改变量的值，将列表中的指定索引元素修改为指定的新值，如果不指定索引项就把整个列表换成新值。\
-![image](https://user-images.githubusercontent.com/55919713/232242029-9f8af1ae-c7aa-4931-8e0d-1c74c91b89df.png)
+  lset和lappend一样接收一个变量名作为参数，也会修改变量的值，将列表中的指定索引元素修改为指定的新值，如果不指定索引项就把整个列表换成新值。\
+  ![image](https://user-images.githubusercontent.com/55919713/232242029-9f8af1ae-c7aa-4931-8e0d-1c74c91b89df.png)
 
 - linsert 在指定索引值的列表中插入新值
-在索引位index的前面插入元素，产生一个新的列表\
-![image](https://user-images.githubusercontent.com/55919713/232242036-2bfe60db-640c-4140-8630-818c786185b9.png)
+  在索引位index的前面插入元素，产生一个新的列表\
+  ![image](https://user-images.githubusercontent.com/55919713/232242036-2bfe60db-640c-4140-8630-818c786185b9.png)
 
 - lsort：对列表内的元素排序
-~~~
-lsort ?options?list
-~~~
-![image](https://user-images.githubusercontent.com/55919713/232242052-0ff8c75e-825b-41e5-9e3a-2271be581ba5.png)
-  1）按照ASCII码的顺序排序，是默认状态
-  2）按照字典顺序排序。
-  3）按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。
-  4）按照整数排序，要求列表里面的元素都能够正确转化为整数.
-![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)
+  ~~~
+  lsort ?options?list
+  ~~~
 
-  1）-increasing 按照升序排列
-  2）-decreasing 按照降序排列
-  3）-indices 返回排序后的元素在原列表中的索引
-  4）-nocase 忽略大小写
+  ![image](https://user-images.githubusercontent.com/55919713/232242052-0ff8c75e-825b-41e5-9e3a-2271be581ba5.png)  
+  1. 按照ASCII码的顺序排序，是默认状态
+  2. 按照字典顺序排序。
+  3. 按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。
+  4.按照整数排序，要求列表里面的元素都能够正确转化为整数
+  ![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
+  1. increasing 按照升序排列
+  2. decreasing 按照降序排列
+  3. indices 返回排序后的元素在原列表中的索引
+  4. nocase 忽略大小写
 - lreverse：反向列表
 返回一个列表，新的列表为原列表的反序形式。
 
