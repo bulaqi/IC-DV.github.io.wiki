@@ -140,10 +140,11 @@ llength $q
 创建列表的方法有很多种，但list是最常见的。\
 另外上面介绍的列表除了创建一个新的列表，还有基于列表为元素的，这里我将其分开。\
 基于单词元素和列表元素的有： { } 、list、lrepeat \
-其余都是基于列表元素\
+其余都是基于列表元素
+
 list与contact的区别：\
-      concat是去掉了一层列表结构后，再组合所有的元素 \
-      ![image](https://user-images.githubusercontent.com/55919713/232241918-c2a50ddc-79aa-4f97-bec8-1b9a73d97c92.png)
+　　concat是去掉了一层列表结构后，再组合所有的元素 \
+　　![image](https://user-images.githubusercontent.com/55919713/232241918-c2a50ddc-79aa-4f97-bec8-1b9a73d97c92.png)
 
 - llength:返回一个列表的元素个数
   llength list \
@@ -184,11 +185,11 @@ list与contact的区别：\
   lsort ?options?list
   ~~~
   ![image](https://user-images.githubusercontent.com/55919713/232242052-0ff8c75e-825b-41e5-9e3a-2271be581ba5.png)  
-  1. 按照ASCII码的顺序排序，是默认状态
-  2. 按照字典顺序排序。
-  3. 按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。
-  4.按照整数排序，要求列表里面的元素都能够正确转化为整数\
-  ![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
+  －　1. 按照ASCII码的顺序排序，是默认状态　
+  －　2. 按照字典顺序排序。
+  －　3. 按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。　　
+  －　4.按照整数排序，要求列表里面的元素都能够正确转化为整数　＼
+![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
   1. increasing 按照升序排列
   2. decreasing 按照降序排列
   3. indices 返回排序后的元素在原列表中的索引
