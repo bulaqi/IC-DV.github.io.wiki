@@ -9,6 +9,7 @@ module hello_world;
 	inital beign
 		int q_rand;
 		std::randmize(q_rand);
+                //std::randomize(q_rand) with(q_randinside{[1:31]};); //注意语法,编译器不会报错,randomize后有括号,括号内包含q_rand,然后with 约束
 		$display("q_rand=%0d",q_rand);// 真随机，调用系统函数，
 		$display("random_data=%0d",$random);//伪随机
 	end
