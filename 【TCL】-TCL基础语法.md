@@ -95,19 +95,19 @@ expected integer but got "2.3"
 ~~~
 ### 4. 常见列表
 列表作为TCL中的一种重要的数据结构：
-- 列表创建方式
-  * 1、使用{ }创建
+- 列表创建方式  
+1．使用{ }创建
 ~~~
 %set a {Hello FPGA!}
 Hello FPGA!
 ~~~
- * 2、通过list进行创建
+  2．通过list进行创建
 因为list本身就是一个TCL，因此与set一起使用的时候就要用到命令置换符[]
 ~~~
 %set b [list Hello FPGA!]
 Hello FPGA!
 ~~~
- * 3、通过contact命令创建列表
+  3．通过contact命令创建列表
 contact的参数可以使任意多个列表，从而实现列表的拼接
 ~~~
 set c [contact $a $b]
@@ -118,7 +118,7 @@ Hello FPGA！ Hello FPGA!
 b c d
 ~~~
 
- * 4、通过lrepeat命令创建列表
+  4．通过lrepeat命令创建列表
 lrepeat命令接收两个参数，第一个参数是重复次数，第二个参数是重复值。
 
 ~~~
@@ -127,7 +127,7 @@ lrepeat命令接收两个参数，第一个参数是重复次数，第二个参�
 ~~~
 
 
- * 5、创建空的列表
+  5．创建空的列表
 空的列表不包含任何值，通常用于列表的初始化。可以通过{}，也可以通过list创建空列表。
 ~~~
 %set p {}
@@ -185,15 +185,15 @@ list与contact的区别：\
   lsort ?options?list
   ~~~
   ![image](https://user-images.githubusercontent.com/55919713/232242052-0ff8c75e-825b-41e5-9e3a-2271be581ba5.png)  
-  －　1. 按照ASCII码的顺序排序，是默认状态　
-  －　2. 按照字典顺序排序。
-  －　3. 按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数。　　
-  －　4.按照整数排序，要求列表里面的元素都能够正确转化为整数　＼
-![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
-  1. increasing 按照升序排列
-  2. decreasing 按照降序排列
-  3. indices 返回排序后的元素在原列表中的索引
-  4. nocase 忽略大小写
+  1.按照ASCII码的顺序排序，是默认状态  
+  2.按照字典顺序排序。  
+  3.按照浮点数排序，要求列表里面的元素都能够正确的转化为浮点数   　
+  4.按照整数排序，要求列表里面的元素都能够正确转化为整数        
+　　　![image](https://user-images.githubusercontent.com/55919713/232242085-cd2d11d5-2393-4da1-a0f8-de9c8f141ffa.png)  
+  * increasing 按照升序排列
+  * decreasing 按照降序排列
+  * indices 返回排序后的元素在原列表中的索引
+  * nocase 忽略大小写
 - lreverse：反向列表
 返回一个列表，新的列表为原列表的反序形式。
 
