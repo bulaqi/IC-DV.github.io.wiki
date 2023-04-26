@@ -26,3 +26,5 @@ grep -rn
 grep -rl
 ### 5.mkdir 
 mkdir -p xx //-p 确保目录名称存在，不存在的就建一个
+### 6.强制执行命令,无需确认,命令前加\
+\rm core.sv 
