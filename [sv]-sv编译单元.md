@@ -38,8 +38,8 @@ endmodule
 ~~~
 这里我们创建了两个包（a_dpk和b_dpk），两个包中的都只有一个打印函数，同时module中也有一个打印函数，（打印函数用于指示所在位置）
 
-打印结果如下：
-![image](https://user-images.githubusercontent.com/55919713/236121273-52cdf477-a6c4-4e69-8165-d5ee717ebbbf.png)
+打印结果如下：\
+![image](https://user-images.githubusercontent.com/55919713/236121273-52cdf477-a6c4-4e69-8165-d5ee717ebbbf.png) \
 从打印结果可以看出，当三者都存在时，打印的是module中声明的函数
 
 那么如果把module中声明的函数注释掉会打印哪个函数呢？
@@ -73,8 +73,8 @@ module test_tb;
     end
 endmodule
 ~~~
-运行结果如下：
-![image](https://user-images.githubusercontent.com/55919713/236121359-7ead2eb2-addc-419c-a791-78d4c55afe6d.png)
+运行结果如下：\
+![image](https://user-images.githubusercontent.com/55919713/236121359-7ead2eb2-addc-419c-a791-78d4c55afe6d.png) \
 可以看到此时打印的是在module中导入的包
 
 那么接下来我们把在module中导入的包注释掉，即把import a_dpk::*;注释掉
@@ -107,17 +107,15 @@ module test_tb;
         $display("\t***********End*********");
     end
 endmodule
-
 ~~~
-下面运行结果：
-![image](https://user-images.githubusercontent.com/55919713/236121473-4f52bdf8-a8a6-4fe6-bda5-1d88914f9983.png)
+下面运行结果：\
+![image](https://user-images.githubusercontent.com/55919713/236121473-4f52bdf8-a8a6-4fe6-bda5-1d88914f9983.png)\
 此时终于把导入$unit编译单元域的内容打印出来了
 
 通过这个过程不难发现，在运行过程中，先从module内部找有没有声明，如果没有声明再从module内部import的包找，如果还是没有才会在module外部import的包中找
-
 这也就是为什么 编译单元域在搜索规则中排第三
-
 那么为什么编译单元域叫$unit呢？我们可以再把代码更改一下
+
 ~~~
 package a_dpk;  //创建一个名为a_dpk的包
     function print();
@@ -147,8 +145,8 @@ module test_tb;
         $display("\t***********End*********");
     end
 endmodule
-
 ~~~
+
 我们把b_dpk注释掉，但依旧将其导入，看看运行结果
 ![image](https://user-images.githubusercontent.com/55919713/236121547-14d9e10f-3182-4b79-9429-6732963b7494.png)
 这里直接显示错误在 $unit，或许$unit只是一个名称，就好像上例中module命名为test_tb一样
@@ -159,6 +157,7 @@ endmodule
 	`define xxx
 `endif
 ~~~
+
 这是C语言中常用的技巧，如果第一次遇到导入语句将其编译到$unit中，再次出现则不会编译
 
 下面我们将上篇笔记中的包用这种方式仿真一下，先给出上篇笔记中包的内容
@@ -177,8 +176,8 @@ package definitions;
         return a * b;
     endfunction
 endpackage 
-
 ~~~
+
 我们将文件名命名为definitions.dpk，其中后缀.dpk是随便起的
 ~~~
 `ifndef	PACK
@@ -200,7 +199,6 @@ endpackage
 
 	import	definitions:: *;	//将包导入到$unit中
 `endif
-
 ~~~
 
 下面是源码和测试文件
@@ -221,7 +219,6 @@ module ALU (
     end
 
 endmodule
-
 ~~~
 
 ~~~
@@ -259,8 +256,8 @@ module ALUtb;
 
     ALU tb(.IW(IW), .result(result), .clk(clk));    //例化
 endmodule
-
 ~~~
-运行结果如下
+
+运行结果如下 \
 ![image](https://user-images.githubusercontent.com/55919713/236121791-a3ae4b8e-a117-44ee-a774-488a6fb106b6.png)
 
