@@ -112,7 +112,7 @@ endmodule
 ![image](https://user-images.githubusercontent.com/55919713/236121473-4f52bdf8-a8a6-4fe6-bda5-1d88914f9983.png)\
 此时终于把导入$unit编译单元域的内容打印出来了
 
-通过这个过程不难发现，在运行过程中，先从module内部找有没有声明，如果没有声明再从module内部import的包找，如果还是没有才会在module外部import的包中找
+通过这个过程不难发现，在运行过程中，**先从module内部找有没有声明，如果没有声明再从module内部import的包找，如果还是没有才会在module外部import的包中找**
 这也就是为什么 编译单元域在搜索规则中排第三
 那么为什么编译单元域叫$unit呢？我们可以再把代码更改一下
 
