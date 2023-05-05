@@ -136,9 +136,8 @@ step 运行的是什么？
 step 可以运行：
 - commands：命令行命令
 - setup tasks：环境配置命令（比如安装个 Node 环境、安装个 Python 环境）
-- action（in your repository, in public repository, in Docker registry）：一段 action（Action 是什么我们后面再说）
-**每个 step 都在自己的运行器环境中运行，并且可以访问工作空间和文件系统**.  
-
+- action（in your repository, in public repository, in Docker registry）：一段 action（Action 是什么我们后面再说）\
+**每个 step 都在自己的运行器环境中运行，并且可以访问工作空间和文件系统**  
 因为每个 step 都在运行器环境中独立运行，所以 **step 之间不会保留对环境变量的更改。**
 ~~~
 # 定义 Workflow 的名字
@@ -171,12 +170,13 @@ jobs:
 ~~~
 #### 5.5 Action 是什么？
 我们可以直接打开下面的 Action 市场来看看：
-https://github.com/marketplace?type=actions
-​github.com/marketplace?type=actions
-Action 其实就是命令，比如 Github 官方给了我们一些默认的命令：
+[httpsithub.com/marketplace?type=actions://github.com/marketplace?type=actions
+​github.com/marketplace?type=actions](https://github.com/marketplace?type=actions) \
+Action 其实就是命令，比如 Github 官方给了我们一些默认的命令：\
 https://github.com/marketplace?type=actions&query=actions
-比如最常用的，check-out 代码到 Workflow 工作区：
+比如最常用的，check-out 代码到 Workflow 工作区：\
 https://link.zhihu.com/?target=https%3A//github.com/marketplace/actions/checkout
+
 #### 5.5.1 我们应该如何使用 Action？
 ~~~
 jobs.<job_id>.steps.uses
@@ -209,14 +209,14 @@ steps:
 #### 5.5.3 上面的 with 参数是什么意思？
 答：有的 Action 可能会需要我们传入一些特定的值：比如上面的 node 版本啊之类的，这些需要我们传入的参数由 with 关键字来引入。
 具体的 Action 需要传入哪些参数，还请去 Github Action Market 中 Action 的页面中查看。
-具体库的使用和参数，我们可以去官方的 Action 市场查看
+具体库的使用和参数，我们可以去官方的 Action 市场查看 \
 https://link.zhihu.com/?target=https%3A//github.com/marketplace/actions/
 #### 5.6 我们如何运行命令行命令？
 ~~~
 jobs.<job_id>.steps.run
 ~~~
-上文说到，steps 可以运行：action 和 command-line programs。
-我们现在已经知道可以使用 uses 来运行 action 了，那么我们该如何运行 command-line programs 呢？
+上文说到，**steps 可以运行：action 和 command-line programs**。
+我们现在已经知道**可以使用 uses 来运行 action 了**，那么我们该如何运行 command-line programs 呢？
 答案是：run
 run 命令在默认状态下会启动一个没有登录的 shell 来作为命令输入器。
 ##### 5.6.1 如何运行多行命令？
