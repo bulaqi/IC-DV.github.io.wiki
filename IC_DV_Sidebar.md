@@ -1,5 +1,6 @@
 ## 待完成事项
   * [待完成事项](https://github.com/bulaqi/IC-DV.github.io/wiki/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91todo-something)
+  * [验证痛点](https://github.com/bulaqi/IC-DV.github.io/wiki/%5BTOP%5D-%E9%AA%8C%E8%AF%81%E7%97%9B%E7%82%B9)
 ## 知乎
   * [IC验证常见问题](https://zhuanlan.zhihu.com/p/611145349)
 
