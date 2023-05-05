@@ -87,10 +87,10 @@ ln -s csh.cshrc /home/zhangsan/.cshrc
 我们可以在统一的初始脚本中加入source ./cshrc.own \
 那么用户只需要在家目录创建一个cshrc.own的文件所谓个性化脚本文件即可
 
-### 常用命令
-module av regel
-module load regel
-moduel list
+### 工作中常用命令
+- module av regel
+- module load regel
+- moduel list
 ### 参考
 [linux中module工具的使用介绍](https://blog.csdn.net/Michael177/article/details/121152904)
 [Linux下Moudle工具的介绍与使用](https://blog.csdn.net/xiaoxiaole0313/article/details/105283411)
