@@ -10,12 +10,12 @@ bsub -J blast -n 10 -R span[hosts=1] -o %J.out -e %J.err -q normal "blastn -quer
 ##### 1.LSF作业脚本1-串行作业（单节点）
 LSF中用户运行作业的主要方式为，编写LSF作业脚本，使用bsub命令提交作业脚本。如下所示为使用LSF脚本blastn.lsf
 ~~~
-#BSUB -J blast
-#BSUB -n 10
-#BSUB -R span[hosts=1]
-#BSUB -o %J.out
-#BSUB -e %J.err
-#BSUB -q normal
+#BSUB -J blast         ### -J 指定作业名称
+#BSUB -n 10            ### -n 作业使用核心数，LSF中一般称之为slot
+#BSUB -R span[hosts=1] ### 指定作业只能在单个节点运行，不能跨节点
+#BSUB -o %J.out        ###  作业标准输出
+#BSUB -e %J.err        ###  作业错误输出
+#BSUB -q normal        ### 作业提交的作业队列
 time blastn -query ./ZS97_cds.fa -out ZS97_cds -db ./MH63_cds -outfmt 6 -evalue 1e-5 -num_threads $LSB_DJOB_NUMPROC
 ~~~
 或者可以提交作业blastn.lsf
