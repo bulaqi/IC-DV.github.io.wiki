@@ -169,11 +169,11 @@ jobs:
         echo $MY_VAR $FIRST_NAME $MIDDLE_NAME $LAST_NAME.
 ~~~
 #### 5.5 Action 是什么？
-我们可以直接打开下面的 Action 市场来看看：
+我们可以直接打开下面的 Action 市场来看看：\
 [httpsithub.com/marketplace?type=actions://github.com/marketplace?type=actions
 ​github.com/marketplace?type=actions](https://github.com/marketplace?type=actions) \
 Action 其实就是命令，比如 Github 官方给了我们一些默认的命令：\
-https://github.com/marketplace?type=actions&query=actions
+https://github.com/marketplace?type=actions&query=actions \
 比如最常用的，check-out 代码到 Workflow 工作区：\
 https://link.zhihu.com/?target=https%3A//github.com/marketplace/actions/checkout
 
@@ -207,7 +207,7 @@ steps:
 我们如果不带版本号的话，其实就是默认使用最新版本的了。
 但是 Github 官方强烈要求我们带上版本号——这样子的话，我们就不会出现：写好一个 Workflow，但是由于某个 Action 的作者一更新，我们的 Workflow 就崩了的问题。
 #### 5.5.3 上面的 with 参数是什么意思？
-答：有的 Action 可能会需要我们传入一些特定的值：比如上面的 node 版本啊之类的，这些需要我们传入的参数由 with 关键字来引入。
+答：有的 Action 可能会需要我们传入一些特定的值：比如上面的 node 版本啊之类的，这些需要我们传入的参数由 with 关键字来引入。\
 具体的 Action 需要传入哪些参数，还请去 Github Action Market 中 Action 的页面中查看。
 具体库的使用和参数，我们可以去官方的 Action 市场查看 \
 https://link.zhihu.com/?target=https%3A//github.com/marketplace/actions/
