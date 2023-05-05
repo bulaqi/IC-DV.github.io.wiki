@@ -10,7 +10,7 @@ ubuntu等使用：apt-get install environment-modules安装
 ### 4. 初始化
 安装module工具后，你会发现它并不是一个可执行的二进制文件，你需要对module工具进行一次初始化。\
 在/usr/share/modules/init(注意此处，可能是module也可能是modules)内部你可以找到针对各个脚本的二进制初始化文件，找到你当前的脚本，source这个二进制文件，例如你是bash脚本，source /usr/share/modules/init/bash之后，你就可以使用module工具了。
-### 5. 基本命令通过命令你可以看出我为什么module和modules傻傻不分了）
+### 5. 基本命令 (通过命令你可以看出我为什么module和modules傻傻不分了）
 - module avail显示可以使用的模块
 - module load/add 加载模块
 - module unload/rm卸载模块
