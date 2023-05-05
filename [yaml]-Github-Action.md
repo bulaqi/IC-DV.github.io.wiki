@@ -137,7 +137,8 @@ step 可以运行：
 - commands：命令行命令
 - setup tasks：环境配置命令（比如安装个 Node 环境、安装个 Python 环境）
 - action（in your repository, in public repository, in Docker registry）：一段 action（Action 是什么我们后面再说）
-**每个 step 都在自己的运行器环境中运行，并且可以访问工作空间和文件系统。**
+**每个 step 都在自己的运行器环境中运行，并且可以访问工作空间和文件系统**.  
+
 因为每个 step 都在运行器环境中独立运行，所以 **step 之间不会保留对环境变量的更改。**
 ~~~
 # 定义 Workflow 的名字
