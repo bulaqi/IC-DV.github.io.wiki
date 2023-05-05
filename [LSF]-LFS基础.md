@@ -177,7 +177,7 @@ bjobs还有一些常用的选项，
 #### 十一、终止作业
 如果用户要在作业提交后终止自己的作业，可以使用bkill命令，用法为bkill jobid。非root用户只能查看、删除自己提交的作业。
 #### 十二、资源查看
-bhosts查看所有节点核心数使用情况
+##### 1. bhosts查看所有节点核心数使用情况
 ![image](https://user-images.githubusercontent.com/55919713/236450603-190ecbd2-b2ca-412a-bbb1-5d431c64abbf.png)
 - HOST_NAME 节点名称
 - STATUS： ok：表示可以接收新作业，只有这种状态可以接受新作业 closed：表示已被作业占满，不接受新作业 unavail和unreach：系统停机或作业调度系统服务有问题
@@ -188,11 +188,12 @@ bhosts查看所有节点核心数使用情况
 - SSUSP 系统所挂起的作业所使用的核数
 - USUSP 用户自行挂起的作业所使用的核数
 - RSV 系统为你预约所保留的核数
-lsload查看所有节点的负载、内存使用等\
+##### 2. lsload查看所有节点的负载、内存使用等
 ![image](https://user-images.githubusercontent.com/55919713/236450717-ada1fb1d-8d45-4bf4-8576-fb5699d44da7.png)
-bqueue查看队列信息 \
+##### 3. bqueue查看队列信息 
+- -l 查看队列的详细信息 
+- -u 查看所用所能使用的队列
+- -m 查看节点所在的队列
 ![image](https://user-images.githubusercontent.com/55919713/236450750-716c96fa-dddd-4302-8205-7ae608ec7fd8.png)
--l 查看队列的详细信息 \
 ![image](https://user-images.githubusercontent.com/55919713/236450802-2a3296f6-fd9c-47e0-a26c-193da53e6515.png)
--u 查看所用所能使用的队列
--m 查看节点所在的队列
+
