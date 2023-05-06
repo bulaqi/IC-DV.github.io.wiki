@@ -138,6 +138,6 @@ eg2:
 - 序列化
 - 配置文件:写 YAML 比 XML 方便，所以 YAML 也可以用来做配置文件，但是，不同语言间的数据流转不建议使用YAML。
 
-###1.4 传输门
-[一文看懂yaml](https://zhuanlan.zhihu.com/p/145173920)
-[YAML 教程,指定显示类型](https://juejin.cn/post/7040030169670631437)
+### 1.4 传输门
+[一文看懂yaml](https://zhuanlan.zhihu.com/p/145173920) \
+[YAML 教程,指定显示类型](https://juejin.cn/post/7040030169670631437) 
