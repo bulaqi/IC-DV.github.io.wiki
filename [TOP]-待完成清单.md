@@ -1,3 +1,4 @@
 1. hvp interduce,见桌面文件HVP intoducation
 2. 梳理synopsis 关于验证的框架,例如 yaml配置和hvp
 3. 根据绿皮书,梳理约束的高级用法,数组的约束,求解器的求解速度
+4. verdi的smartlog https://blog.csdn.net/Michael177/article/details/123579058
